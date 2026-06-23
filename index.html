@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch API - Estructura MVC</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <div class="container my-5">
+        <h1 class="mb-5 fw-bold text-center text-uppercase">Fetch API utilizando estructura MVC</h1>
+
+        <div class="card p-4 shadow-sm mb-5">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h3 class="h5 text-muted mb-0">Ejercicio 1: Listar usuarios</h3>
+                <button type="button" class="btn btn-primary fw-bold" onclick="UserController.listar()">Cargar Usuarios</button>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-hover align-middle mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Correo Electrónico</th>
+                            <th>Ciudad</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaUsuarios">
+                        <tr>
+                            <td colspan="4" class="text-center text-muted">Presiona "Cargar Usuarios" para poblar la tabla.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="card p-4 shadow-sm">
+            <h3 class="h5 text-muted mb-3">Ejercicio 2: Buscar un usuario por ID</h3>
+            <div class="row g-3 align-items-center mb-4">
+                <div class="col-md-4">
+                    <input type="text" id="userIdInput" class="form-control" placeholder="Ingrese el ID del usuario (Ej: 1-10)">
+                </div>
+                <div class="col-auto">
+                    <button type="button" class="btn btn-dark fw-bold" onclick="UserController.buscarPorId()">Buscar Usuario</button>
+                </div>
+            </div>
+
+            <div id="resultadoUsuario"></div>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
